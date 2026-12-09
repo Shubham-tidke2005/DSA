@@ -466,4 +466,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shubham-tidke2005/DSA/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Shubham-tidke2005/DSA/tree/master/1137-n-th-tribonacci-number) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Shubham-tidke2005/DSA/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
